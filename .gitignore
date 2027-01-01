@@ -1,0 +1,4 @@
+output/
+Stm32/
+.vscode/
+*.exe
